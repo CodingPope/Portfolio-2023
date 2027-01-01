@@ -159,6 +159,11 @@
     bottom: 24%;
     transform: translateY(50%);
 
+    /* Keep clear of the text column when it sits on the right */
+    @nest .summary[data-alternate='true'] & {
+      right: 0;
+    }
+
     @media (--mediaTablet) {
       width: 80%;
       right: -10%;
