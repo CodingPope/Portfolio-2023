@@ -1,0 +1,127 @@
+.experience {
+  overflow-x: hidden;
+}
+
+.section {
+  display: flex;
+  justify-content: center;
+  padding-top: var(--space5XL);
+  padding-bottom: var(--space3XL);
+
+  @media (--mediaMobile), (--mediaMobileLS) {
+    padding-top: var(--space4XL);
+  }
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 100%;
+  gap: var(--space4XL);
+  width: 100%;
+  max-width: var(--maxWidthL);
+
+  @media (--mediaMobile) {
+    gap: var(--space3XL);
+  }
+}
+
+.intro {
+  max-width: var(--maxWidthM);
+  margin-top: var(--spaceL);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spaceL) var(--spaceXL);
+  margin-top: var(--spaceXL);
+}
+
+.label {
+  display: grid;
+  grid-template-columns: var(--space4XL) 1fr;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: var(--spaceXL);
+}
+
+.labelText {
+  margin: 0;
+  font-size: var(--fontSizeBodyS);
+  font-weight: var(--fontWeightMedium);
+  line-height: var(--lineHeightTitle);
+  color: rgb(var(--rgbPrimary));
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spaceXL);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @media (--mediaTablet) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (--mediaMobileS) {
+    grid-template-columns: 100%;
+  }
+}
+
+.stat {
+  display: grid;
+  align-content: start;
+  gap: var(--spaceS);
+}
+
+.statValue {
+  font-size: var(--fontSizeH3);
+  font-weight: var(--fontWeightMedium);
+  line-height: var(--lineHeightTitle);
+  color: var(--colorTextTitle);
+  white-space: nowrap;
+}
+
+.role {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: var(--space2XL);
+  padding: var(--space2XL) 0;
+  border-top: 1px solid rgb(var(--rgbText) / 0.1);
+
+  @media (--mediaTablet) {
+    grid-template-columns: 100%;
+    gap: var(--spaceL);
+    padding: var(--spaceXL) 0;
+  }
+}
+
+.roleMeta {
+  display: grid;
+  gap: var(--spaceXS);
+  margin-top: var(--spaceM);
+}
+
+.highlights {
+  margin: var(--spaceL) 0;
+  color: var(--colorTextBody);
+}
+
+.stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spaceS);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stackItem {
+  padding: var(--spaceXS) 12px;
+  font-size: var(--fontSizeBodyXS);
+  color: var(--colorTextBody);
+  background: rgb(var(--rgbText) / 0.08);
+}

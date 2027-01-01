@@ -1,3 +1,5 @@
+import AniBusterL from 'assets/AniBuster-large.webp';
+import AniBuster from 'assets/AniBuster.webp';
 import figmaCoverL from 'assets/figmaCover-large.webp';
 import figmaCover from 'assets/figmaCover.webp';
 import gamestackTexture2Placeholder from 'assets/gamestack-list-placeholder.jpg';
@@ -25,7 +27,13 @@ import { ProjectSummary } from 'layouts/Home/ProjectSummary';
 import { useEffect, useRef, useState } from 'react';
 import styles from './Home.module.css';
 
-const disciplines = ['Full-stack', 'Front-end', 'Content Creator', 'Oreo Enthusiast'];
+const disciplines = [
+  'Frontend',
+  'Full-stack',
+  'AI',
+  'Content Creator',
+  'Oreo Enthusiast',
+];
 
 export const Home = () => {
   const [visibleSections, setVisibleSections] = useState([]);
@@ -36,6 +44,7 @@ export const Home = () => {
   const projectThree = useRef();
   const projectFour = useRef();
   const projectFive = useRef();
+  const projectSix = useRef();
   const details = useRef();
 
   useEffect(() => {
@@ -46,6 +55,7 @@ export const Home = () => {
       projectThree,
       projectFour,
       projectFive,
+      projectSix,
       details,
     ];
 
@@ -134,10 +144,43 @@ Vanna streams live-feel market data into a customizable grid workspace — watch
         sectionRef={projectTwo}
         visible={visibleSections.includes(projectTwo.current)}
         index={2}
-        title="Social Circle"
+        title="Ani-Buster"
+        description="AI-powered anime recommendations, served from a 90s-style video store.
+
+Tell it a few shows and movies you love and Ani-Buster pulls three anime off the shelf, with a reason for each pick. It combines OpenAI suggestions with semantic search, verifies candidates against AniList, and lets you swap a pick without another AI call."
+        techStack={[
+          'Next.js + TypeScript',
+          'OpenAI APIs',
+          'Embeddings & semantic search',
+          'Zod',
+          'Upstash Redis',
+          'Vitest & Playwright',
+        ]}
+        status="Live"
+        buttonText="Try it live"
+        buttonLink="https://anibuster.vercel.app/"
+        secondaryButtonText="GitHub"
+        secondaryButtonLink="https://github.com/CodingPope/AniBuster"
+        model={{
+          type: 'laptop',
+          alt: 'Ani-Buster home screen styled as a video rental store, with a membership card form for entering favorite shows',
+          textures: [
+            {
+              srcSet: [AniBuster, AniBusterL],
+              placeholder: sprTexturePlaceholder,
+            },
+          ],
+        }}
+      />
+      <ProjectSummary
+        id="project-3"
+        sectionRef={projectThree}
+        visible={visibleSections.includes(projectThree.current)}
+        index={3}
+        title="Social Circl"
         description="Map-first hyperlocal events platform -
 
-A product-focused app designed to help people meet organically through shared interests. Social Circle rethinks local discovery by combining real-time maps, event-based interaction, and lightweight social context—without turning connection into a swipe game."
+A product-focused app designed to help people meet organically through shared interests. Social Circl rethinks local discovery by combining real-time maps, event-based interaction, and lightweight social context—without turning connection into a swipe game."
         techStack={[
           'React Native',
           'Firebase',
@@ -146,12 +189,12 @@ A product-focused app designed to help people meet organically through shared in
           'RSVP & discovery',
           'Interest-based filtering',
         ]}
-        status="TestFlight beta"
+        status="Live on the App Store"
         caseStudyLink="/articles/Why-Social-Circle-Exists"
         buttonText="GitHub"
         buttonLink="https://github.com/CodingPope/SocialCircle"
-        secondaryButtonText="Join TestFlight"
-        secondaryButtonLink="https://testflight.apple.com/join/qSuvsM4q"
+        secondaryButtonText="App Store"
+        secondaryButtonLink="https://apps.apple.com/us/app/social-circl/id6752225384"
         model={{
           type: 'phone',
           alt: 'App login screen',
@@ -168,10 +211,11 @@ A product-focused app designed to help people meet organically through shared in
         }}
       />
       <ProjectSummary
-        id="project-3"
-        sectionRef={projectThree}
-        visible={visibleSections.includes(projectThree.current)}
-        index={3}
+        id="project-4"
+        alternate
+        sectionRef={projectFour}
+        visible={visibleSections.includes(projectFour.current)}
+        index={4}
         title="Nice to Meet Ya"
         description="Private community spaces for the groups you actually share a place or a pastime with -
 
@@ -203,11 +247,10 @@ A mobile app for apartment buildings, HOAs, dog meetups, pickup sports and other
         }}
       />
       <ProjectSummary
-        id="project-4"
-        alternate
-        sectionRef={projectFour}
-        visible={visibleSections.includes(projectFour.current)}
-        index={4}
+        id="project-5"
+        sectionRef={projectFive}
+        visible={visibleSections.includes(projectFive.current)}
+        index={5}
         title="ProxChat"
         description="Proximity-based voice/chat experiment
 
@@ -237,10 +280,11 @@ A concept project exploring how communication can emerge from shared physical pr
         }}
       />
       <ProjectSummary
-        id="project-5"
-        sectionRef={projectFive}
-        visible={visibleSections.includes(projectFive.current)}
-        index={5}
+        id="project-6"
+        alternate
+        sectionRef={projectSix}
+        visible={visibleSections.includes(projectSix.current)}
+        index={6}
         title="UI/UX Designs"
         description="Projects that I am currently building out on Figma"
         buttonText="View project"

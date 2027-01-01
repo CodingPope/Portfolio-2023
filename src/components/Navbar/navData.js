@@ -1,3 +1,6 @@
+export const resumeUrl =
+  'https://docs.google.com/document/d/1OMj6oEuFbUCDovvEGTE1CB0mV_a1jXIoG-v51Gq5gpI/edit?usp=sharing';
+
 export const navLinks = [
   {
     label: 'Projects',
@@ -6,6 +9,10 @@ export const navLinks = [
   {
     label: 'Details',
     pathname: '/#details',
+  },
+  {
+    label: 'Experience',
+    pathname: '/experience',
   },
   {
     label: 'Articles',
@@ -20,7 +27,7 @@ export const navLinks = [
 export const socialLinks = [
   {
     label: 'Resume',
-    url: 'https://docs.google.com/document/d/1OMj6oEuFbUCDovvEGTE1CB0mV_a1jXIoG-v51Gq5gpI/edit?usp=sharing',
+    url: resumeUrl,
     icon: 'resume',
   },
   {

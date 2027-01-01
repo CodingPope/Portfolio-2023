@@ -40,26 +40,24 @@ export const Contact = () => {
 
     setSending(true);
 
-    emailjs
-      .sendForm('service_o7575xh', 'template_mhwh75h', form.current)
-      .then(
-        () => {
-          setComplete(true);
-          setSending(false);
-        },
+    emailjs.sendForm('service_o7575xh', 'template_mhwh75h', form.current).then(
+      () => {
+        setComplete(true);
+        setSending(false);
+      },
 
-        () => {
-          setError('Your message could not be sent. Please try again in a moment.');
-          setSending(false);
-        }
-      );
+      () => {
+        setError('Your message could not be sent. Please try again in a moment.');
+        setSending(false);
+      }
+    );
   };
 
   return (
     <Section className={styles.contact}>
       <Meta
         title="Contact"
-        description="Send me a message if you’re interested in discussing a project or if you just want to say hi"
+        description="Send me a message if you want to discuss a project or say hi"
       />
       <Transition unmount in={!complete} timeout={1600}>
         {(visible, status) => (
@@ -155,7 +153,7 @@ export const Contact = () => {
               className={styles.completeTitle}
               data-status={status}
             >
-              Message Sent
+              Message sent
             </Heading>
             <Text
               size="l"
@@ -164,7 +162,7 @@ export const Contact = () => {
               data-status={status}
               style={getDelay(tokens.base.durationXS)}
             >
-              I’ll get back to you within a couple days, sit tight
+              I&apos;ll get back to you within a couple of days.
             </Text>
             <Button
               secondary

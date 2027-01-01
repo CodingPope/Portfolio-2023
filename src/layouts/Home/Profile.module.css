@@ -142,6 +142,15 @@
   }
 }
 
+.resumeButton {
+  margin-top: var(--spaceXL);
+  opacity: 0;
+
+  &[data-visible='true'] {
+    opacity: 1;
+  }
+}
+
 .socialLinks {
   display: flex;
   gap: var(--spaceM);
@@ -155,6 +164,14 @@
   }
 }
 
-.socialButton {
-  opacity: 1;
+.socialLinks .socialButton {
+  --buttonTextColor: var(--colorTextTitle);
+
+  &::after {
+    background: rgb(var(--rgbText) / 0.1);
+  }
+
+  &:hover::after {
+    background: rgb(var(--rgbText) / 0.18);
+  }
 }
