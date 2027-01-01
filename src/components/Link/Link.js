@@ -17,7 +17,7 @@ export const Link = forwardRef(({ href, ...rest }, ref) => {
   }
 
   return (
-    <RouterLink href={href} scroll={false} passHref>
+    <RouterLink href={href} scroll={false} passHref legacyBehavior>
       <LinkContent ref={ref} {...rest} />
     </RouterLink>
   );
