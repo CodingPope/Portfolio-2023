@@ -4,12 +4,13 @@ export const accomplishments = [
     label: 'employees with access to the Wells Fargo tools my team modernized',
   },
   {
-    value: '~40',
-    label: 'identity and access applications AccessPoint helps bring into one interface',
+    value: 'About 40',
+    label:
+      'identity and access applications that AccessPoint helps combine into one interface',
   },
   {
-    value: '308 → 0',
-    label: 'accessibility violations flagged by automated scans',
+    value: '308 to 0',
+    label: 'accessibility violations in automated scans, before and after my fixes',
   },
   {
     value: '2',
@@ -21,14 +22,14 @@ export const roles = [
   {
     company: 'Walmart',
     title: 'Software Engineer (Contract)',
-    dates: 'Mar 2026 – Oct 2026',
+    dates: 'Mar 2026 to Oct 2026',
     location: 'Remote',
     summary:
       'Built mobile features for store associates as part of a four-person frontend team.',
     highlights: [
-      'Built React Native and TypeScript features for MyWalmart ModFlex, helping associates update product placement, replace items and edit barcodes.',
-      'Added manager approvals for restricted price changes in CompShopper, a project reviewed by Walmart’s CTO.',
-      'Coordinated barcode scanner events and API calls with Redux-Saga, and fixed scanner state errors, Android navigation issues and app freezes.',
+      'Built React Native and TypeScript features for MyWalmart ModFlex. Store associates use them to update product placement, replace items and edit barcodes.',
+      "Added manager approvals for restricted price changes in CompShopper, a project reviewed by Walmart's CTO.",
+      'Coordinated barcode scanner events and API calls with Redux-Saga. Fixed scanner state errors, Android navigation issues and app freezes.',
       'Used feature flags to support multilingual releases from pilot stores to international rollout.',
       'Built an AI testing skill that finds coverage gaps, generates unit tests and runs existing tests.',
     ],
@@ -37,17 +38,17 @@ export const roles = [
   {
     company: 'Wells Fargo',
     title: 'Software Engineer',
-    dates: 'May 2022 – Nov 2025',
+    dates: 'May 2022 to Nov 2025',
     location: 'Denver, CO',
     summary:
       'Led frontend architecture for a three-engineer team modernizing internal identity and access management tools.',
     highlights: [
-      'Led the migration from Blazor to React and TypeScript, including a shared component library and patterns for state, routing, error handling and .NET API integration.',
+      'Led the migration from Blazor to React and TypeScript. Built a shared component library and defined patterns for state, routing, error handling and .NET API integration.',
       'Designed and built nearly all of the AccessPoint frontend, a single interface for employee and device searches.',
-      'Interviewed users and presented high-fidelity prototypes to settle conflicting requirements without a dedicated product owner.',
-      'Improved keyboard navigation and screen reader support, taking automated scans from 308 violations to none.',
+      'Interviewed users and presented high-fidelity prototypes to resolve conflicting requirements without a dedicated product owner.',
+      'Improved keyboard navigation and screen reader support. Automated scans went from 308 violations to none.',
       'Established automated testing with Jest, React Testing Library and Playwright in existing CI pipelines.',
-      'Mentored two senior engineers, onboarded contractors, and wrote shared GitHub Copilot instructions for testing and code quality.',
+      'Mentored two senior engineers and onboarded contractors. Wrote shared GitHub Copilot instructions for testing and code quality.',
       'Prototyped a conversational AI interface for searching across internal applications.',
     ],
     stack: ['React', 'TypeScript', '.NET', 'Jest', 'Playwright', 'WCAG AA'],
@@ -58,15 +59,15 @@ export const earlierRoles = [
   {
     company: 'Capgemini and PatientNow',
     title: 'Full-Stack and Frontend Developer (Contract)',
-    dates: 'Dec 2021 – Apr 2022',
+    dates: 'Dec 2021 to Apr 2022',
     summary:
       'Built analytics dashboards and reusable React and TypeScript components on REST and GraphQL services.',
   },
   {
     company: 'Joe Pope Media',
     title: 'Founder, Web Developer and Designer',
-    dates: 'Jan 2016 – Nov 2021',
+    dates: 'Jan 2016 to Nov 2021',
     summary:
-      'Delivered 8+ websites and full-stack JavaScript applications for small businesses, from client discovery and design through deployment and support.',
+      'Delivered 8+ websites and full-stack JavaScript applications for small businesses. Handled client discovery, design, development, deployment and support.',
   },
 ];

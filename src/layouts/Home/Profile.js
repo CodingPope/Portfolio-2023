@@ -21,22 +21,21 @@ const ProfileText = ({ visible, titleId }) => (
       <DecoderText text="Hi there" start={visible} delay={500} />
     </Heading>
     <Text className={styles.description} data-visible={visible} size="l" as="p">
-      I’m Joe Pope, a senior frontend and full-stack engineer with 7+ years of experience
-      and a background in web design. At Wells Fargo, I led frontend architecture for a
-      three-engineer team modernizing tools available to 20,000+ employees. Most recently,
-      I shipped React Native features for Walmart store associates.
+      I&apos;m Joe Pope, a senior frontend and full-stack engineer with 7+ years of
+      experience and a background in web design. At Wells Fargo, I led frontend
+      architecture for a three-engineer team. We modernized tools available to 20,000+
+      employees. In 2026, I built React Native features for Walmart store associates.
     </Text>
     <Text className={styles.description} data-visible={visible} size="l" as="p">
-      I work mainly in React, TypeScript and Node.js, with a focus on design systems,
-      accessibility, testing and AI features that solve a real problem. I’m comfortable
-      owning a product from the first user interview and prototype through to release, and
-      I enjoy mentoring other engineers along the way.
+      I work mainly in React, TypeScript and Node.js. I build design systems, accessible
+      interfaces, automated tests and AI features. At Wells Fargo, I also interviewed
+      users, designed prototypes and mentored two senior engineers in React.
     </Text>
     <Text className={styles.description} data-visible={visible} size="l" as="p">
-      I’m also an entrepreneur at heart. I founded Joe Pope Media to design and build
-      websites for small businesses, and I’m always turning new ideas into products, from
-      a trading terminal to a social events app. Outside of work, I make YouTube videos,
-      travel, camp, longboard and game.
+      I&apos;m an entrepreneur too. I founded Joe Pope Media to design and build websites
+      for small businesses. I also build my own products, including Vanna, a paper trading
+      terminal, and Social Circle, a local events app. Outside of work, I make YouTube
+      videos, travel, camp, longboard and game.
     </Text>
   </Fragment>
 );
