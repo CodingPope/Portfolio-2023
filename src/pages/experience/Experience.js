@@ -49,9 +49,9 @@ export const Experience = () => (
             <DecoderText text="Experience" />
           </Heading>
           <Text as="p" size="l" className={styles.intro}>
-            I&apos;m a senior frontend and full-stack engineer with 7+ years of
-            experience. I build accessible React and TypeScript products, lead frontend
-            architecture and mentor other engineers.
+            I&apos;m a senior frontend and full-stack engineer with 10+ years of
+            experience, including 7+ in enterprise. I build accessible React and
+            TypeScript products, lead frontend architecture and mentor other engineers.
           </Text>
           <div className={styles.actions}>
             <Button href={resumeUrl}>View my resume</Button>

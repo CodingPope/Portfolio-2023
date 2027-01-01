@@ -177,10 +177,10 @@ Tell it a few shows and movies you love and Ani-Buster pulls three anime off the
         sectionRef={projectThree}
         visible={visibleSections.includes(projectThree.current)}
         index={3}
-        title="Social Circle"
+        title="Social Circl"
         description="Map-first hyperlocal events platform -
 
-A product-focused app designed to help people meet organically through shared interests. Social Circle rethinks local discovery by combining real-time maps, event-based interaction, and lightweight social context—without turning connection into a swipe game."
+A product-focused app designed to help people meet organically through shared interests. Social Circl rethinks local discovery by combining real-time maps, event-based interaction, and lightweight social context—without turning connection into a swipe game."
         techStack={[
           'React Native',
           'Firebase',
@@ -189,12 +189,12 @@ A product-focused app designed to help people meet organically through shared in
           'RSVP & discovery',
           'Interest-based filtering',
         ]}
-        status="TestFlight beta"
+        status="Live on the App Store"
         caseStudyLink="/articles/Why-Social-Circle-Exists"
         buttonText="GitHub"
         buttonLink="https://github.com/CodingPope/SocialCircle"
-        secondaryButtonText="Join TestFlight"
-        secondaryButtonLink="https://testflight.apple.com/join/qSuvsM4q"
+        secondaryButtonText="App Store"
+        secondaryButtonLink="https://apps.apple.com/us/app/social-circl/id6752225384"
         model={{
           type: 'phone',
           alt: 'App login screen',

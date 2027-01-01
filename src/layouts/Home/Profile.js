@@ -21,10 +21,11 @@ const ProfileText = ({ visible, titleId }) => (
       <DecoderText text="Hi there" start={visible} delay={500} />
     </Heading>
     <Text className={styles.description} data-visible={visible} size="l" as="p">
-      I&apos;m Joe Pope, a senior frontend and full-stack engineer with 7+ years of
-      experience and a background in web design. At Wells Fargo, I led frontend
-      architecture for a three-engineer team. We modernized tools available to 20,000+
-      employees. In 2026, I built React Native features for Walmart store associates.
+      I&apos;m Joe Pope, a senior frontend and full-stack engineer with 10+ years of
+      experience, including 7+ in enterprise. I have a background in web design. At Wells
+      Fargo, I led frontend architecture for a three-engineer team. We modernized tools
+      available to 20,000+ employees. In 2026, I built React Native features for Walmart
+      store associates.
     </Text>
     <Text className={styles.description} data-visible={visible} size="l" as="p">
       I work mainly in React, TypeScript and Node.js. I build design systems, accessible
@@ -34,7 +35,7 @@ const ProfileText = ({ visible, titleId }) => (
     <Text className={styles.description} data-visible={visible} size="l" as="p">
       I&apos;m an entrepreneur too. I founded Joe Pope Media to design and build websites
       for small businesses. I also build my own products, including Vanna, a paper trading
-      terminal, and Social Circle, a local events app. Outside of work, I make YouTube
+      terminal, and Social Circl, a local events app. Outside of work, I make YouTube
       videos, travel, camp, longboard and game.
     </Text>
   </Fragment>
